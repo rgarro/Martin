@@ -11,7 +11,7 @@ https://www.paypal.com/paypalme/gospelOfLuke/25
 
 I imitated the sound behind an Apocalipse Now scene which is written somewhere in the Real Book of jazz but with different pitch, hope you liked the shrimp. 
 
-Goa Morte Music Loop: https://soundcloud.com/dorje-trolo/goamorte
+Goa Morte Music Loop: https://soundcloud.com/trolo-dj/goamorte
 
 
 [![dj krush ... ](https://raw.githubusercontent.com/rgarro/Martin/refs/heads/master/martin.png)]
